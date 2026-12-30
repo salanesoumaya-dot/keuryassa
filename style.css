@@ -1,20 +1,43 @@
-body{
+body {
+    margin: 0;
     background-color: #C05A3A;
 }
-header{
-    display: flex;
-    gap: 40px;
 
-}
-nav{
+header {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px 30px;
     display: flex;
-    gap: 40px;
+    align-items: center;
+    background-color: #1F4D3A;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
 }
-nav a{
+
+img {
+    width: 100%;
+    max-width: 100px;
+    margin-left: 12px;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 18%;
+    margin-right: 8%; 
+    gap: 20px;
+}
+
+nav a {
+    display: inline-block;
+    font-size: 14px;
+    padding: 8px 10px;
+    color: #FFFFFF;
     text-decoration: none;
-    color: #f8f4ec;
-    font-size: 22px;
 }
-nav :hover{
-    color: #d4a017;
+
+nav a:hover {
+    background-color: #D4A017;
+    color: #1F4D3A;
+    transform: translateY(-3px);
 }
