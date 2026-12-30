@@ -1,3 +1,20 @@
 body{
     background-color: #C05A3A;
 }
+header{
+    display: flex;
+    gap: 40px;
+
+}
+nav{
+    display: flex;
+    gap: 40px;
+}
+nav a{
+    text-decoration: none;
+    color: #f8f4ec;
+    font-size: 22px;
+}
+nav :hover{
+    color: #d4a017;
+}
