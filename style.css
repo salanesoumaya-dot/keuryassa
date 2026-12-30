@@ -41,7 +41,36 @@ nav a:hover {
     color: #1F4D3A;
     transform: translateY(-3px);
 }
-header span{
-    color: #F8F4EC;
-    margin-left: 15px;
+
+.cartes{
+    display: flex;
+    gap: 20px;
+    
+  
+}
+.carte{
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: #F8F4EC;
+    padding: 15px;
+    align-items: stretch;
+    flex: 1;
+
+}
+.carte imag{
+width: 100%;
+height: 200px;
+max-width: 100%;
+margin-left: 0;
+object-fit: cover;
+border-radius: 8px;
+
+}
+#commander{
+    box-sizing: border-box ;
+    width: 250px;
+    background-color: #F8F4EC;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
 }
