@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,9 +7,10 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="page">
     <header>
         <img src="teranga-gourmande.jpeg" alt="logo">
+        <span>Teranga Gourmande</span>
         <nav>
             <a href="#accueil">Accueil</a>
             <a href="#menu">Menu</a>
@@ -18,54 +18,73 @@
             <a href="#contact">Contact</a>
         </nav>
     </header>
+
     <main>
         <section id="accueil">
-            <h1 id=" titre">teranga-gourmande la vrai cuisine senegalaise</h1>
-            <p>Savouez nos plats preparer toujours avec amour</p>
-            <button>Plat du jour</button>
-            <button>Mode soir</button>
-            <button>Mode jour</button>
+            <h1 id="titre">Teranga Gourmande, la vraie cuisine sénégalaise</h1>
+            <p>Savourez nos plats, préparés toujours avec amour.</p>
+            <button onclick="changerTitre()">Plat du jour</button>
+            <button onclick="modeSoir()">Mode soir</button>
+            <button onclick="modeJour()">Mode jour</button>
         </section>
+
         <section id="menu">
             <h2>Notre menu</h2>
             <div class="cartes">
                 <div class="carte">
-                    <img src="" alt="">
-                    <h3>Domado</h3>
-                    <p>viande mizote avec une sauce tomate et du riz blanc</p>
-                    <p>2000FCFA</p>
+                    <img src="domada.jpg" alt="Domoda">
+                    <h3>Domoda</h3>
+                    <p>Viande mijotée avec une sauce tomate et du riz blanc.</p>
+                    <p>2000 FCFA</p>
                 </div>
                 <div class="carte">
-                    <img src="" alt="">
-                    <h3>Thiéboudiène</h3>
-                    <p>riz au poisson</p>
-                    <p>3000FCFA</p>
+                    <img src="imathieboudiene.jpg" alt="Thiéboudienne">
+                    <h3>Thiéboudienne</h3>
+                    <p>Riz au poisson et aux légumes, dans une sauce tomate.</p>
+                    <p>3000 FCFA</p>
                 </div>
                 <div class="carte">
-                    <img src="" alt="">
-                    <h3>Thiebou yapp</h3>
-                    <p>riz cuit avec de la viande</p>
-                    <p>3500FCFA</p>
+                    <img src="thiebouyapp.jpg" alt="Thiébou yapp">
+                    <h3>Thiébou yapp</h3>
+                    <p>Riz cuit avec de la viande et des légumes.</p>
+                    <p>3500 FCFA</p>
                 </div>
                 <div class="carte">
-                    <img src="" alt="">
-                    <h3>Mafe</h3>
-                    <p>viande mizote dans une sauce d'arachide accompagner du riz blanc</p>
-                    <p>2500FCFA</p>
+                    <img src="mafe.jpg" alt="Mafé">
+                    <h3>Mafé</h3>
+                    <p>Viande mijotée dans une sauce d'arachide, accompagnée de riz blanc.</p>
+                    <p>2500 FCFA</p>
                 </div>
             </div>
-                <section id="Commander">
-                    <h2>Commander un plat</h2>
-                    <p>2500FCFA</p>
-                    <input type="number" id="quantite">
-                    <button>Calculer</button>
-                    <p id="total">Total 0 FCFA</p>
-                </section>
-           
         </section>
 
+        <section id="commander">
+            <h2>Commander un plat</h2>
+            <p>Mafé : 2500 FCFA le plat</p>
+            <input type="number" id="quantite">
+            <button onclick="calculer()">Calculer</button>
+            <p id="total">Total : 0 FCFA</p>
+        </section>
+
+        <section>
+            <h2>Nos horaires</h2>
+            <button onclick="afficherHoraires()">Voir les horaires</button>
+            <button onclick="cacherHoraires()">Cacher</button>
+            <p id="horaires">Tous les jours de 11h à 23h</p>
+        </section>
+
+        <section id="contact">
+            <h2>Réserver une table</h2>
+            <input type="text" id="nom" placeholder="Votre prénom">
+            <button onclick="reserver()">Réserver</button>
+            <p id="message"></p>
+        </section>
     </main>
+
+    <footer>
+        <p>&copy;2026 Teranga Gourmande - Dakar,Keur massar, Sénégal</p>
+    </footer>
+
     <script src="script.js"></script>
 </body>
-
 </html>

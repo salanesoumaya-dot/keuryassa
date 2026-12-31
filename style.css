@@ -57,20 +57,36 @@ nav a:hover {
     flex: 1;
 
 }
-.carte imag{
+.carte img{
 width: 100%;
 height: 200px;
 max-width: 100%;
-margin-left: 0;
 object-fit: cover;
 border-radius: 8px;
 
 }
-#commander{
-    box-sizing: border-box ;
-    width: 250px;
+button {
+    background-color: #D4A017;
+    color: #1F4D3A;
+    border:none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+button :hover{
     background-color: #F8F4EC;
-    padding: 15px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    border-radius: 12px;
+
+}
+#accueil{
+    text-align: center;
+    padding: 40px;
+
+}
+@media ( max-width : 768px){
+    .cartes{ 
+        flex-direction: column;  
+    }
+}
+#horaires{
+    display: none;
 }
